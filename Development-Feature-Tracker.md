@@ -1,21 +1,32 @@
-Welcome to the DVR-Scan wiki, used for development specific book-keeping and idea management.
+Welcome to the PySceneDetect feature tracker, used for development specific book-keeping and idea management.  In this context, features include application features, enhancements, bugfixes, and any other changes to the codebase or PySceneDetect project in general.
 
 ------------------------------------------------
 
-## Features Under Development & Consideration
+## Under Development & Consideration
 
-### Features Under Development for Upcoming v0.4.1 Release
+### Under Development for Next Release (v0.4.1)
 
- - export scenes in HTML format
- - fix input video seeking and duration/end time setting when combined with export flag
+| Type | Description | Complete | Issue |
+| :---         | :--- |    :---:      |          :---: |
+| feature | export scenes in HTML format |  N     | [#17](https://github.com/Breakthrough/PySceneDetect/issues/17)    |
+| bugfix | fix input video seeking and duration/end time setting when combined with export flag    |   N  | N/A     |
 
 
-### Tasks & Features for Subsequent v0.4.2 Release
+------------------------------------------------
 
- - multithreaded implementation of detection algorithms for improved performance
+### Planned for Subsequent Release (v0.4.2)
 
-### Ideas Under Consideration Moving Forwards
+| Type | Description | Complete | Issue |
+| :---         | :--- |    :---:      |          :---: |
+| enhancement | multithreaded implementation of detection algorithms for improved performance |  N     | N/A    |
 
- - output either Bash or batch script (maybe use Python script instead) containing ffmpeg calls for each scene?
- - improve robustness of content-aware detection by combining with edge detection (similar to MATLAB-based scene change detector)
- - automatic threshold detection for the current scene detection methods (can be done in pre-pass if necessary)
+
+------------------------------------------------
+
+### Under Consideration for Future Minor/Major Release (v0.4.3 / v0.5)
+
+| Type | Description | Complete | Issue |
+| :---         | :--- |    :---:      |          :---: |
+| feature | output either Bash or batch script (maybe use Python script instead) containing `ffmpeg` calls for each scene |  N     | N/A    |
+| enhancement | improve robustness of content-aware detection by combining with edge detection (similar to MATLAB-based scene change detector) |  N     | N/A    |
+| feature | automatic threshold detection for the current scene detection methods (can be done in pre-pass if necessary) |  N     | N/A    |
