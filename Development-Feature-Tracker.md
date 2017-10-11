@@ -2,13 +2,11 @@ Welcome to the PySceneDetect feature tracker, used for development specific book
 
 Note that development of v0.5 is underway, which includes major changes to the PySceneDetect API.  From that release forwards, however, the API should be considered stable, and backwards compatibility will be considered at that point for all major changes.  For a sample of the new API, see the [v0.5 test script](https://github.com/Breakthrough/PySceneDetect/blob/master/api_test.py), which just showcases some of the basic usage and features (used mainly for development purposes).
 
-The issues/features below for the v0.4.1 release will be considered for inclusion directly in the following v0.5 release.  Those scheduled for v0.4.2 will be deferred to a future release.
-
 ------------------------------------------------
 
 ## Under Development & Consideration
 
-### Under Development for Next Release (v0.4.1)
+### Under Development for Next Release (v0.5)
 
 | Type | Description | Complete | Issue |
 | :---         | :--- |    :---:      |          :---: |
@@ -18,16 +16,16 @@ The issues/features below for the v0.4.1 release will be considered for inclusio
 
 ------------------------------------------------
 
-### Planned for Subsequent Release (v0.4.2)
+### Planned for Subsequent Release (v0.5.1)
 
 | Type | Description | Complete | Issue |
 | :---         | :--- |    :---:      |          :---: |
 | enhancement | multithreaded implementation of detection algorithms for improved performance |  N     | N/A    |
-
+| feature | output scene list in HTML format, using a built-in template, or allow the user to create one (will require HTML templating engine) |  N     | N/A    |
 
 ------------------------------------------------
 
-### Under Consideration for Future Minor/Major Release (v0.4.3 / v0.5)
+### Under Consideration for Future Minor/Major Release (v0.5.2 / v0.6)
 
 | Type | Description | Complete | Issue |
 | :---         | :--- |    :---:      |          :---: |
