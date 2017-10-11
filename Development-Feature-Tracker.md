@@ -1,5 +1,9 @@
 Welcome to the PySceneDetect feature tracker, used for development specific book-keeping and idea management.  In this context, features include application features, enhancements, bugfixes, and any other changes to the codebase or PySceneDetect project in general.
 
+Note that development of v0.5 is underway, which includes major changes to the PySceneDetect API.  From that release forwards, however, the API should be considered stable, and backwards compatibility will be considered at that point for all major changes.  For a sample of the new API, see the [v0.5 test script](https://github.com/Breakthrough/PySceneDetect/blob/master/api_test.py), which just showcases some of the basic usage and features (used mainly for development purposes).
+
+The issues/features below for the v0.4.1 release will be considered for inclusion directly in the following v0.5 release.  Those scheduled for v0.4.2 will be deferred to a future release.
+
 ------------------------------------------------
 
 ## Under Development & Consideration
