@@ -10,7 +10,7 @@ Note that development of v0.5 is underway, which includes major changes to the P
 
 | Type | Description | Complete | Issue |
 | :---         | :--- |    :---:      |          :---: |
-| feature | export scenes in HTML format |  N     | [#17](https://github.com/Breakthrough/PySceneDetect/issues/17)    |
+| feature | export scenes in HTML format - create and use a built-in template by default, or allow the user to create one (note, will require selecting a particular HTML templating engine) |  N     | [#17](https://github.com/Breakthrough/PySceneDetect/issues/17)    |
 | bugfix | fix input video seeking and duration/end time setting when combined with export flag    |   N  | N/A     |
 
 
@@ -21,7 +21,6 @@ Note that development of v0.5 is underway, which includes major changes to the P
 | Type | Description | Complete | Issue |
 | :---         | :--- |    :---:      |          :---: |
 | enhancement | multithreaded implementation of detection algorithms for improved performance |  N     | N/A    |
-| feature | output scene list in HTML format, using a built-in template, or allow the user to create one (will require HTML templating engine) |  N     | N/A    |
 
 ------------------------------------------------
 
