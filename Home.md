@@ -10,7 +10,7 @@ Development for upcoming releases happens in the `develop` branch.  When the nex
 
 ## Maintainers
 
-Currently @Breakthrough and @wjs018 are the primary maintainers of the codebase and approvals for pull requests.  Others are welcome to join if they show interest, and are willing to make contributions to the project.
+Currently @Breakthrough and @wjs018 are the primary maintainers of the codebase and approvals for pull requests.  If you have interest and are willing to make contributions to the project, we are actively seeking more maintainers/approvers.
 
 ## Builds
 
