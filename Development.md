@@ -1,5 +1,5 @@
 
-## Development
+## Overview
 
 Features and bugs are addressed here on Github. Pull requests are encouraged.
 
