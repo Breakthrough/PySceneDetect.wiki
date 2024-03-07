@@ -4,9 +4,13 @@ Welcome to the PySceneDetect wiki! This wiki is used to coordinate development o
 
 Features and bugs are addressed here on Github. Pull requests are encouraged.
 
-## Branches
+## Pull Requests & Branches
 
-Development for upcoming releases happens in the `develop` branch.  When the next release is ready, `develop` should be merged back into `main`, and a new release branch created (e.g. `releases/0.6.2`) at the same point.  From this branch, the documentation is generated and maintained, as well as any bugfixes. Once the release is ready, the exact commit of a particular release should be tagged (e.g. `v0.6.2-release`).  Documentation for releases is built from their respective release branches, and the website is built from `main`.
+Please base any pull requests for code changes against [the `develop` branch](https://github.com/Breakthrough/PySceneDetect/tree/develop). The website and documentation for scenedetect.com/docs/latest are built from `main`, and [documentation for releases](https://scenedetect.com/docs/) is built from their respective `release/` branches.
+
+## Releases 
+
+When the next release is ready, a new branch is cut from `develop` (e.g. `releases/0.6.2`). When the release is ready and tagged (e.g. `v0.6.2-release`), it is merged back into `main`. Finally, `develop` is updated and merged with `main`, and development resumes.
 
 ## Maintainers
 
