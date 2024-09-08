@@ -6,11 +6,11 @@ Features and bugs are addressed here on Github. Pull requests are encouraged.
 
 ## Pull Requests & Branches
 
-Please base any pull requests for code changes against [the `develop` branch](https://github.com/Breakthrough/PySceneDetect/tree/develop). The website and documentation for scenedetect.com/docs/latest are built from `main`, and [documentation for releases](https://scenedetect.com/docs/) is built from their respective `release/` branches.
+The website and documentation for scenedetect.com/docs/latest are built from `main`, and [documentation for releases](https://scenedetect.com/docs/) is built from their respective `release/` branches.
 
 ## Releases 
 
-When the next release is ready, a new branch is cut from `develop` (e.g. `releases/0.6.2`). When the release is ready and tagged (e.g. `v0.6.2-release`), it is merged back into `main`. Finally, `develop` is updated and merged with `main`, and development resumes.
+When the next release is ready, a new branch is cut from `main` (e.g. `releases/0.6.2`). The website itself is built from main, so it should be updated separately in the release branch.  When the release is ready and tagged (e.g. `v0.6.2-release`), it is merged back into `main` to update the website, etc.
 
 ## Maintainers
 
