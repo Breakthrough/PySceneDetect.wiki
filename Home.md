@@ -14,7 +14,7 @@ When the next release is ready, a new branch is cut from `main` (e.g. `releases/
 
 ## Maintainers
 
-Currently @Breakthrough and @wjs018 are the primary maintainers of the codebase and approvals for pull requests.  If you have interest and are willing to make contributions to the project, we are actively seeking more maintainers/approvers.
+Currently @Breakthrough and @wjs018 are the primary maintainers of the codebase and approvals for pull requests.  If you have interest and are willing to make contributions to the project, we are actively seeking more maintainers/approvers. Feel free to [reach out via Discord](https://discord.gg/H83HbJngk7), or just start submitting pull requests. 
 
 ## Builds
 
